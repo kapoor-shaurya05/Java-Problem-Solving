@@ -11,10 +11,9 @@ public class Printing_interest {
         float t = sc.nextFloat();
 
         Float SI = (p * r * t)/100;
-        System.out.println(SI);
+        System.out.println("Simple Interest is: " + SI);
 
         double CI = p * Math.pow(1 + (r / 100), t) - p;
-        System.out.println(CI);
-
+        System.out.println("Compound Interest is: " + CI);
     }
 }
